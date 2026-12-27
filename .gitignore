@@ -1,0 +1,34 @@
+# Godot 4
+.godot/
+*.import.bak
+export_presets.cfg
+*.tmp
+
+# Builds e exportações
+build/
+builds/
+export/
+*.exe
+*.pck
+*.zip
+*.tar.gz
+
+# Fontes pesadas / trabalho local (ficam fora do repo)
+assets-fonte/
+conceitos/
+shots/
+
+# Sistema e editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Segredos
+.env
+.env.*
+*.key
+*.pem
+credentials*
+*secret*
